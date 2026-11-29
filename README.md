@@ -10,10 +10,10 @@
 
 ## 一键安装（Gemini CLI）
 
-把本包推到一个 GitHub 仓库后，一条命令装好：
+一条命令装好：
 
 ```text
-gemini extensions install https://github.com/<你的账号>/novel-checkpoint-kit
+gemini extensions install https://github.com/inl-xin/novel-checkpoint-kit
 ```
 
 装完后在小说项目里把 `templates/` 里的两份模板拷到项目根目录，改名为 `设定集.md` 和 `剧情存档.md`，之后：
